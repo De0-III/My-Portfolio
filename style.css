@@ -26,12 +26,12 @@ body {
   align-items: center;
 
   /* LIGHT MODE BG */
-  background: url("images/BG WHITE.png") center / cover no-repeat;
+  background: url("BG WHITE.png") center / cover no-repeat;
 }
 
 /* DARK MODE */
 body.dark {
-  background: url("images/BG DARK.png") center / cover no-repeat;
+  background: url("BG DARK.png") center / cover no-repeat;
   color: var(--light-text);
 }
 
@@ -1320,4 +1320,5 @@ body.dark .contact-item[href]:hover {
 @keyframes copy-feedback {
   0%, 100% { transform: translateY(-8px) scale(1.02); }
   50% { transform: translateY(-8px) scale(1.05); }
+
 }
